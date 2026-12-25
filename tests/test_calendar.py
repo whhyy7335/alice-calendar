@@ -40,5 +40,8 @@ class Calendar(unittest.TestCase):
             for layout in SIZES:
                 svg=page(rows,t,layout,voice='今天 & 明天',aside='悄悄话')
                 ElementTree.fromstring(svg)
+                self.assertEqual("<circle" in svg,layout=="card")
+                self.assertEqual(t["name"] in svg,layout=="card")
+                self.assertEqual("2027   /" in svg,layout=="card")
                 self.assertEqual('<polygon' in svg,i==4 and layout!='card')
         self.assertEqual(raster(page(rows,t,'preview')).size,(1080,1440))

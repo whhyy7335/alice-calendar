@@ -66,9 +66,10 @@ def page(rows,t,layout,art=None,voice='',aside='',draft=False,stamp=None):
         out.append(f'<rect width="{aw}" height="{ah}" fill="{col}" opacity=".22"/>')
         text(aw/2,ah*.52,'无字插画留位  /  排版校样',26,dark)
     text(x+12,b+73,month,84,dark,1,'start')
-    text(x+145,b+44,t['name'],32,INK,1,'start')
-    text(x+145,b+76,year+'   /   '+col,18,dark,0,'start')
-    out.append(f'<circle cx="{x+335}" cy="{b+50}" r="16" fill="{col}" stroke="#C9B896"/>')
+    if card:
+        text(x+145,b+44,t['name'],32,INK,1,'start')
+        text(x+145,b+76,year+'   /   '+col,18,dark,0,'start')
+        out.append(f'<circle cx="{x+335}" cy="{b+50}" r="16" fill="{col}" stroke="#C9B896"/>')
     text(x+945,b+38,voice,23,INK,1,'end',500)
     text(x+945,b+74,aside,18,'#5C4632',0,'end',500)
     if stamp:

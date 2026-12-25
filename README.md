@@ -56,4 +56,14 @@ python scripts/alice.py --year 2028 --draft --out output/draft
 
 ## 发布边界
 
-包内无官方人物图、私有手册、字体文件或密钥。公开二创许可不涵盖商业使用，发布前核对公司内部授权。字体选择 Noto CJK（SIL OFL 1.1），按实际文件保留许可证。Python 依赖由使用者安装，分别遵循各项目许可证。源码未代作者指定开源许可证。公开仓库前请决定授权范围，检查自加的素材、文案和导出文件。
+包内含官方人物参考子集，不含私有手册、字体文件或密钥。公开二创许可不涵盖商业使用，发布前核对公司内部授权。字体选择 Noto CJK（SIL OFL 1.1），按实际文件保留许可证。Python 依赖由使用者安装，分别遵循各项目许可证。源码未代作者指定开源许可证。公开仓库前请决定授权范围，检查自加的素材、文案和导出文件。
+
+## v0.6 · 本地角色参考
+
+来源 [miyang-ai/alice_fanart](https://github.com/miyang-ai/alice_fanart/tree/main/refs/alice)。人物资料、三视图与表情、16 套衣柜位于 references/alice_fanart/refs/alice。可用 python scripts/assets.py 检查是否完整。未收录其他角色、案例、Logo 或上游脚本。
+
+版权所有 © 2026 米羊科技（上海）有限公司。上述资料适用[上游二创许可全文](references/alice_fanart/LICENSE)，分发时保留许可与版权声明。公开非官方二创须清晰标注「Alice（白艾莉）/ 洛小山为米羊科技（上海）有限公司的角色形象，本作品为非官方二创。」商业用途需另获书面授权。此许可不作为月历代码的许可证。
+
+## v0.7
+
+月历隐藏色名、年份、HEX 与色样，独立色卡仍显示。

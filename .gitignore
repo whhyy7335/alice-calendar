@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+art/
+output/
+copy.json
+*.ttc
+*.ttf
+*.otf
+*.zip
+.DS_Store
